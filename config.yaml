@@ -1,0 +1,24 @@
+# config.yaml
+# 系统基础配置
+fps: 1                   # 帧率（每秒处理帧数）
+duration: 10             # 警报视频时长（秒）
+quality: 80              # 视频/图片质量（0-100）
+
+# 算法配置
+algorithm: "GAO_KONG_QIN_XIAN"     # 算法名称
+algorithm_id: "MB-20250428-0001"  # 算法唯一标识
+model_path: "./yolov8n.pt"        # 模型路径
+confidence: 0.8          # 检测置信度阈值
+iou: 0.7                 # NMS交并比阈值
+device: 0                # 设备（0=GPU，-1=CPU）
+classes: [0]             # 检测目标类别（0=人）
+
+# 流更新配置
+update_interval: 60      # 流配置更新间隔（秒）
+
+# 后端接口配置
+heartbeat_url: "http://backend-api/heartbeat"  # 心跳/流配置接口
+alert_api: "http://backend-api/alerts"         # 警报上报接口
+
+# 存储路径配置（容器内路径，会映射到宿主机）
+alerts_root: "/app/alerts"  # 警报根目录

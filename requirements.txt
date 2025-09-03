@@ -1,0 +1,7 @@
+# 基础依赖
+python>=3.8
+numpy>=1.21.0
+opencv-python>=4.5.0
+ultralytics>=8.0.0
+requests>=2.25.0
+pyyaml>=6.0.0  # 用于解析YAML配置
